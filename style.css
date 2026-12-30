@@ -10,60 +10,135 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background: #0b1120;
+    background: #0d1623;
     color: white;
     line-height: 1.6;
 }
 
+header {
+    background: #141c2b;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
 nav {
     display: flex;
-    flex-wrap: wrap;
+    justify-content: space-between;
     align-items: center;
-    gap: 25px;
     padding: 20px 8%;
-    background: #111827;
 }
 
-nav h2 {
+.logo {
     color: #38bdf8;
-    margin-right: auto;
+    font-size: 28px;
 }
 
-a {
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
     color: #38bdf8;
     text-decoration: none;
+    transition: 0.3s;
 }
 
-a:hover {
+.nav-links a:hover {
     color: white;
 }
 
 section {
-    padding: 70px 8%;
+    padding: 80px 8%;
+    scroll-margin-top: 80px;
 }
 
 #home {
-    min-height: 70vh;
+    min-height: 65vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
+    align-items: flex-start;
 }
 
-h1 {
-    font-size: clamp(40px, 8vw, 80px);
+#home h1 {
+    font-size: clamp(48px, 6vw, 90px);
     color: #38bdf8;
 }
 
-h2 {
+#home h2 {
+    font-size: 30px;
     margin-bottom: 15px;
 }
 
-@media (max-width: 600px) {
+p {
+    color: #cbd5e1;
+}
+
+section h2 {
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #0d1623;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #7dd3fc;
+    transform: translateY(-3px);
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #334155;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+}
+
+.card a {
+    color: #38bdf8;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #141c2b;
+}
+
+@media (max-width: 768px) {
     nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 12px;
     }
 
     section {
-        padding: 40px 5%;
+        padding: 50px 5%;
     }
 }

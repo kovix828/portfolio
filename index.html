@@ -2,50 +2,72 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Kovix | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kovix | Developer Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
 
-    <nav>
-        <h2>Kovix</h2>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <header>
+        <nav>
+            <h2 class="logo">Kovix</h2>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
 
     <section id="home">
         <h1>Hi, I'm Kovix</h1>
         <h2>Software Developer</h2>
-        <p>Welcome to my personal portfolio.</p>
+        <p>I build modern, creative, and responsive websites.</p>
+
+        <a class="btn" href="#projects">View My Projects</a>
+        <a class="btn" href="#contact">Contact Me</a>
     </section>
 
     <section id="about">
         <h2>About Me</h2>
-        <p>I'm passionate about software development.</p>
+        <p>I'm passionate about software development,
+        web design, and building innovative digital experiences.</p>
     </section>
 
     <section id="skills">
         <h2>My Skills</h2>
-        <p>HTML, CSS, JavaScript, Git, GitHub</p>
+        <div class="skills">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Git</div>
+            <div class="card">GitHub</div>
+        </div>
     </section>
 
     <section id="projects">
         <h2>My Projects</h2>
-        <p>My projects are coming soon.</p>
+        <div class="card">
+            <h3>Personal Portfolio</h3>
+            <p>My responsive developer portfolio website.</p>
+            <a href="https://github.com/kovix828/portfolio"
+               target="_blank">View Source Code</a>
+        </div>
     </section>
 
     <section id="contact">
-        <h2>Contact</h2>
-        <a href="https://github.com/kovix828">
-            My GitHub
-        </a>
+        <h2>Contact Me</h2>
+        <p>Connect with me on GitHub.</p>
+        <a class="btn" href="https://github.com/kovix828"
+           target="_blank">My GitHub</a>
     </section>
 
-    <script src="script.js"></script>
+    <footer>
+        <p>© 2026 Kovix. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>
